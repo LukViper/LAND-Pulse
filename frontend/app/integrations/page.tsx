@@ -3,7 +3,7 @@
 import { useEffect, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { Globe, CheckCircle, Clock } from 'lucide-react';
-import { api, IntegrationEndpoint, getToken } from '@/lib/api';
+import { api, IntegrationEndpoint, getToken, API_BASE } from '@/lib/api';
 
 export default function IntegrationsPage() {
   const router = useRouter();
@@ -26,7 +26,7 @@ export default function IntegrationsPage() {
       <div className="card mb-6">
         <p className="text-sm text-gray-600">
           Full OpenAPI documentation available at{' '}
-          <a href={`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:8000'}/docs`} target="_blank" rel="noopener noreferrer" className="text-primary-600 hover:underline">
+          <a href={`${API_BASE}/docs`} target="_blank" rel="noopener noreferrer" className="text-primary-600 hover:underline">
             /docs (Swagger UI)
           </a>
         </p>

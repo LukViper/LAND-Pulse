@@ -282,7 +282,7 @@ mindmap
 | **Analytics** | Recharts, custom KPI engine | Charts & national metrics |
 | **Storage** | Local uploads / MinIO (S3) | PDF & dataset repository |
 | **DevOps** | Docker / Podman Compose, GitHub Actions | CI/CD & deployment |
-| **Deployment** | Render (render.yaml) | Cloud hosting config |
+| **Deployment** | Vercel (monorepo) / Render (render.yaml) | Cloud hosting config |
 
 ---
 
@@ -327,6 +327,10 @@ cd frontend && npm install && npm run dev
 | Govt Official | `official@landpulse.gov.in` | `demo123` | Dashboard, audit, simulation |
 | Institution Admin | `admin@landpulse.gov.in` | `demo123` | Innovation portal, all modules |
 | Public | `public@landpulse.gov.in` | `demo123` | Read-only access |
+
+### Option C — Vercel (production demo)
+
+Deploy the monorepo (Next.js frontend + FastAPI backend) with root [`vercel.json`](vercel.json). Full steps: [`docs/vercel-deploy.md`](docs/vercel-deploy.md).
 
 ---
 
