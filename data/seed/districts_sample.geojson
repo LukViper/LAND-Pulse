@@ -1,0 +1,55 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {"district_code": "MH-PUN", "district_name": "Pune", "state_name": "Maharashtra"},
+      "geometry": {"type": "Polygon", "coordinates": [[[73.5, 18.2], [74.2, 18.2], [74.2, 18.8], [73.5, 18.8], [73.5, 18.2]]]}
+    },
+    {
+      "type": "Feature",
+      "properties": {"district_code": "MH-MUM", "district_name": "Mumbai Suburban", "state_name": "Maharashtra"},
+      "geometry": {"type": "Polygon", "coordinates": [[[72.7, 19.0], [73.1, 19.0], [73.1, 19.3], [72.7, 19.3], [72.7, 19.0]]]}
+    },
+    {
+      "type": "Feature",
+      "properties": {"district_code": "KA-BLR", "district_name": "Bengaluru Urban", "state_name": "Karnataka"},
+      "geometry": {"type": "Polygon", "coordinates": [[[77.4, 12.8], [77.8, 12.8], [77.8, 13.2], [77.4, 13.2], [77.4, 12.8]]]}
+    },
+    {
+      "type": "Feature",
+      "properties": {"district_code": "KA-MYS", "district_name": "Mysuru", "state_name": "Karnataka"},
+      "geometry": {"type": "Polygon", "coordinates": [[[76.2, 12.0], [76.8, 12.0], [76.8, 12.5], [76.2, 12.5], [76.2, 12.0]]]}
+    },
+    {
+      "type": "Feature",
+      "properties": {"district_code": "RJ-JAI", "district_name": "Jaipur", "state_name": "Rajasthan"},
+      "geometry": {"type": "Polygon", "coordinates": [[[75.5, 26.5], [76.0, 26.5], [76.0, 27.2], [75.5, 27.2], [75.5, 26.5]]]}
+    },
+    {
+      "type": "Feature",
+      "properties": {"district_code": "OR-BBS", "district_name": "Khordha", "state_name": "Odisha"},
+      "geometry": {"type": "Polygon", "coordinates": [[[85.5, 20.0], [86.0, 20.0], [86.0, 20.5], [85.5, 20.5], [85.5, 20.0]]]}
+    },
+    {
+      "type": "Feature",
+      "properties": {"district_code": "GJ-AHD", "district_name": "Ahmedabad", "state_name": "Gujarat"},
+      "geometry": {"type": "Polygon", "coordinates": [[[72.4, 22.8], [72.8, 22.8], [72.8, 23.2], [72.4, 23.2], [72.4, 22.8]]]}
+    },
+    {
+      "type": "Feature",
+      "properties": {"district_code": "TN-CHN", "district_name": "Chennai", "state_name": "Tamil Nadu"},
+      "geometry": {"type": "Polygon", "coordinates": [[[80.1, 12.8], [80.4, 12.8], [80.4, 13.2], [80.1, 13.2], [80.1, 12.8]]]}
+    },
+    {
+      "type": "Feature",
+      "properties": {"district_code": "MH-NAG", "district_name": "Nagpur", "state_name": "Maharashtra"},
+      "geometry": {"type": "Polygon", "coordinates": [[[78.9, 21.0], [79.3, 21.0], [79.3, 21.4], [78.9, 21.4], [78.9, 21.0]]]}
+    },
+    {
+      "type": "Feature",
+      "properties": {"district_code": "KA-HUB", "district_name": "Hubballi", "state_name": "Karnataka"},
+      "geometry": {"type": "Polygon", "coordinates": [[[75.0, 15.2], [75.4, 15.2], [75.4, 15.6], [75.0, 15.6], [75.0, 15.2]]]}
+    }
+  ]
+}

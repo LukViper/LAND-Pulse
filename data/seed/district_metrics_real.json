@@ -1,0 +1,300 @@
+{
+  "districts": [
+    {
+      "district_code": "GJ-AHD",
+      "district_name": "Ahmadabad",
+      "state_name": "Gujarat",
+      "dilrmp_completion_pct": 95.6,
+      "mutation_turnaround_days": 16,
+      "dispute_count": 2240,
+      "climate_vulnerability_index": 0.55,
+      "land_use_agriculture_pct": 38.4,
+      "land_use_urban_pct": 42.6,
+      "land_use_forest_pct": 6.8
+    },
+    {
+      "district_code": "GJ-RAJ",
+      "district_name": "Rajkot",
+      "state_name": "Gujarat",
+      "dilrmp_completion_pct": 93.2,
+      "mutation_turnaround_days": 19,
+      "dispute_count": 780,
+      "climate_vulnerability_index": 0.57,
+      "land_use_agriculture_pct": 52.6,
+      "land_use_urban_pct": 28.4,
+      "land_use_forest_pct": 4.8
+    },
+    {
+      "district_code": "GJ-SUR",
+      "district_name": "Surat",
+      "state_name": "Gujarat",
+      "dilrmp_completion_pct": 94.8,
+      "mutation_turnaround_days": 17,
+      "dispute_count": 1890,
+      "climate_vulnerability_index": 0.59,
+      "land_use_agriculture_pct": 44.2,
+      "land_use_urban_pct": 38.5,
+      "land_use_forest_pct": 5.1
+    },
+    {
+      "district_code": "KA-BLR",
+      "district_name": "Bangalore Urban",
+      "state_name": "Karnataka",
+      "dilrmp_completion_pct": 99.1,
+      "mutation_turnaround_days": 10,
+      "dispute_count": 2680,
+      "climate_vulnerability_index": 0.44,
+      "land_use_agriculture_pct": 12.5,
+      "land_use_urban_pct": 72.8,
+      "land_use_forest_pct": 8.3
+    },
+    {
+      "district_code": "KA-BEL",
+      "district_name": "Belgaum",
+      "state_name": "Karnataka",
+      "dilrmp_completion_pct": 97.8,
+      "mutation_turnaround_days": 12,
+      "dispute_count": 720,
+      "climate_vulnerability_index": 0.46,
+      "land_use_agriculture_pct": 68.2,
+      "land_use_urban_pct": 14.1,
+      "land_use_forest_pct": 10.5
+    },
+    {
+      "district_code": "KA-DKN",
+      "district_name": "Dakshin Kannad",
+      "state_name": "Karnataka",
+      "dilrmp_completion_pct": 98.0,
+      "mutation_turnaround_days": 11,
+      "dispute_count": 540,
+      "climate_vulnerability_index": 0.5,
+      "land_use_agriculture_pct": 45.3,
+      "land_use_urban_pct": 28.6,
+      "land_use_forest_pct": 18.2
+    },
+    {
+      "district_code": "KA-MYS",
+      "district_name": "Mysore",
+      "state_name": "Karnataka",
+      "dilrmp_completion_pct": 98.4,
+      "mutation_turnaround_days": 11,
+      "dispute_count": 890,
+      "climate_vulnerability_index": 0.41,
+      "land_use_agriculture_pct": 58.6,
+      "land_use_urban_pct": 22.4,
+      "land_use_forest_pct": 12.7
+    },
+    {
+      "district_code": "MH-MUM",
+      "district_name": "Mumbai",
+      "state_name": "Maharashtra",
+      "dilrmp_completion_pct": 98.5,
+      "mutation_turnaround_days": 12,
+      "dispute_count": 4120,
+      "climate_vulnerability_index": 0.61,
+      "land_use_agriculture_pct": 8.4,
+      "land_use_urban_pct": 78.6,
+      "land_use_forest_pct": 4.2
+    },
+    {
+      "district_code": "MH-NAG",
+      "district_name": "Nagpur",
+      "state_name": "Maharashtra",
+      "dilrmp_completion_pct": 94.1,
+      "mutation_turnaround_days": 18,
+      "dispute_count": 1950,
+      "climate_vulnerability_index": 0.48,
+      "land_use_agriculture_pct": 62.3,
+      "land_use_urban_pct": 18.7,
+      "land_use_forest_pct": 14.5
+    },
+    {
+      "district_code": "MH-PUN",
+      "district_name": "Pune",
+      "state_name": "Maharashtra",
+      "dilrmp_completion_pct": 96.8,
+      "mutation_turnaround_days": 14,
+      "dispute_count": 2840,
+      "climate_vulnerability_index": 0.52,
+      "land_use_agriculture_pct": 48.2,
+      "land_use_urban_pct": 31.5,
+      "land_use_forest_pct": 12.1
+    },
+    {
+      "district_code": "MH-SAT",
+      "district_name": "Satara",
+      "state_name": "Maharashtra",
+      "dilrmp_completion_pct": 95.4,
+      "mutation_turnaround_days": 16,
+      "dispute_count": 680,
+      "climate_vulnerability_index": 0.45,
+      "land_use_agriculture_pct": 58.9,
+      "land_use_urban_pct": 15.2,
+      "land_use_forest_pct": 18.4
+    },
+    {
+      "district_code": "MH-THA",
+      "district_name": "Thane",
+      "state_name": "Maharashtra",
+      "dilrmp_completion_pct": 97.2,
+      "mutation_turnaround_days": 13,
+      "dispute_count": 3560,
+      "climate_vulnerability_index": 0.58,
+      "land_use_agriculture_pct": 22.1,
+      "land_use_urban_pct": 55.4,
+      "land_use_forest_pct": 16.8
+    },
+    {
+      "district_code": "OR-CUT",
+      "district_name": "Cuttack",
+      "state_name": "Odisha",
+      "dilrmp_completion_pct": 86.2,
+      "mutation_turnaround_days": 30,
+      "dispute_count": 840,
+      "climate_vulnerability_index": 0.68,
+      "land_use_agriculture_pct": 52.7,
+      "land_use_urban_pct": 24.8,
+      "land_use_forest_pct": 16.2
+    },
+    {
+      "district_code": "OR-GAN",
+      "district_name": "Ganjam",
+      "state_name": "Odisha",
+      "dilrmp_completion_pct": 84.5,
+      "mutation_turnaround_days": 32,
+      "dispute_count": 620,
+      "climate_vulnerability_index": 0.71,
+      "land_use_agriculture_pct": 55.4,
+      "land_use_urban_pct": 18.6,
+      "land_use_forest_pct": 19.8
+    },
+    {
+      "district_code": "OR-KHO",
+      "district_name": "Khordha",
+      "state_name": "Odisha",
+      "dilrmp_completion_pct": 88.7,
+      "mutation_turnaround_days": 28,
+      "dispute_count": 980,
+      "climate_vulnerability_index": 0.65,
+      "land_use_agriculture_pct": 46.3,
+      "land_use_urban_pct": 32.1,
+      "land_use_forest_pct": 15.4
+    },
+    {
+      "district_code": "RJ-BIK",
+      "district_name": "Bikaner",
+      "state_name": "Rajasthan",
+      "dilrmp_completion_pct": 88.1,
+      "mutation_turnaround_days": 27,
+      "dispute_count": 420,
+      "climate_vulnerability_index": 0.81,
+      "land_use_agriculture_pct": 38.5,
+      "land_use_urban_pct": 12.8,
+      "land_use_forest_pct": 3.2
+    },
+    {
+      "district_code": "RJ-JAI",
+      "district_name": "Jaipur",
+      "state_name": "Rajasthan",
+      "dilrmp_completion_pct": 92.3,
+      "mutation_turnaround_days": 22,
+      "dispute_count": 1680,
+      "climate_vulnerability_index": 0.72,
+      "land_use_agriculture_pct": 54.8,
+      "land_use_urban_pct": 28.6,
+      "land_use_forest_pct": 8.2
+    },
+    {
+      "district_code": "RJ-JOD",
+      "district_name": "Jodhpur",
+      "state_name": "Rajasthan",
+      "dilrmp_completion_pct": 89.5,
+      "mutation_turnaround_days": 25,
+      "dispute_count": 1120,
+      "climate_vulnerability_index": 0.78,
+      "land_use_agriculture_pct": 42.1,
+      "land_use_urban_pct": 18.4,
+      "land_use_forest_pct": 5.6
+    },
+    {
+      "district_code": "TN-CHE",
+      "district_name": "Chennai",
+      "state_name": "Tamil Nadu",
+      "dilrmp_completion_pct": 97.5,
+      "mutation_turnaround_days": 11,
+      "dispute_count": 3120,
+      "climate_vulnerability_index": 0.63,
+      "land_use_agriculture_pct": 15.2,
+      "land_use_urban_pct": 68.4,
+      "land_use_forest_pct": 3.8
+    },
+    {
+      "district_code": "TN-COI",
+      "district_name": "Coimbatore",
+      "state_name": "Tamil Nadu",
+      "dilrmp_completion_pct": 96.8,
+      "mutation_turnaround_days": 13,
+      "dispute_count": 760,
+      "climate_vulnerability_index": 0.47,
+      "land_use_agriculture_pct": 42.8,
+      "land_use_urban_pct": 35.2,
+      "land_use_forest_pct": 14.6
+    },
+    {
+      "district_code": "TN-MAD",
+      "district_name": "Madurai",
+      "state_name": "Tamil Nadu",
+      "dilrmp_completion_pct": 95.9,
+      "mutation_turnaround_days": 14,
+      "dispute_count": 920,
+      "climate_vulnerability_index": 0.51,
+      "land_use_agriculture_pct": 48.5,
+      "land_use_urban_pct": 28.9,
+      "land_use_forest_pct": 12.1
+    }
+  ],
+  "state_baselines": {
+    "Maharashtra": {
+      "dilrmp_pct": 95.2,
+      "avg_mutation_days": 15,
+      "disputes_per_1000": 8.4,
+      "source": "DoLR DILRMP State Dashboard 2025"
+    },
+    "Karnataka": {
+      "dilrmp_pct": 98.1,
+      "avg_mutation_days": 11,
+      "disputes_per_1000": 5.2,
+      "source": "Karnataka Bhoomi / DoLR"
+    },
+    "Rajasthan": {
+      "dilrmp_pct": 91.5,
+      "avg_mutation_days": 23,
+      "disputes_per_1000": 6.8,
+      "source": "Rajasthan Jamabandi / DoLR"
+    },
+    "Odisha": {
+      "dilrmp_pct": 87.2,
+      "avg_mutation_days": 29,
+      "disputes_per_1000": 5.9,
+      "source": "Odisha Bhulekh / DoLR"
+    },
+    "Gujarat": {
+      "dilrmp_pct": 93.8,
+      "avg_mutation_days": 17,
+      "disputes_per_1000": 7.1,
+      "source": "Gujarat AnyRoR / DoLR"
+    },
+    "Tamil Nadu": {
+      "dilrmp_pct": 96.4,
+      "avg_mutation_days": 12,
+      "disputes_per_1000": 6.5,
+      "source": "TN Patta Chitta / DoLR"
+    }
+  },
+  "national": {
+    "dilrmp_pct": 94.0,
+    "districts_digitized": 685,
+    "states_ut_covered": 36,
+    "source": "DoLR Annual Report 2024-25"
+  }
+}

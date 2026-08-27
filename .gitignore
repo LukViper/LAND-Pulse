@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+backend/.venv/
+.env
+.env.local
+
+# Build
+.next/
+dist/
+build/
+*.egg-info/
+
+# Storage
+uploads/
+storage/
+*.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+postgres_data/
+minio_data/
+
+# Logs
+*.log
