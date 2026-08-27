@@ -34,3 +34,12 @@ minio_data/
 
 # Logs
 *.log
+
+# SIH submission / presentation (not needed in code repo)
+*.pptx
+*.pdf
+docs/ppt-content.md
+scripts/generate_ppt.py
+
+# Duplicate runtime seed copies
+backend/data/
