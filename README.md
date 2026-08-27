@@ -16,7 +16,7 @@
 
 *A secure, AI-enabled national knowledge ecosystem for evidence-based land governance in India*
 
-[Live Demo](#-quick-start) · [Architecture](#-system-architecture) · [Data Sources](#-real-data--metrics) · [API Docs](http://localhost:8000/docs)
+[Live Demo](#quick-start) | [Architecture](#system-architecture) | [Data Sources](#real-data--metrics) | [API Docs](http://localhost:8000/docs)
 
 </div>
 
@@ -150,15 +150,15 @@ flowchart LR
 
 | # | Module | Route | Description | Status |
 |---|--------|-------|-------------|--------|
-| 1 | National Dashboard | `/dashboard` | KPIs, land use trends, dispute analytics | ✅ Live |
-| 2 | Knowledge Repository | `/repository` | Research, policy, legal docs, datasets, case studies | ✅ Live |
-| 3 | AI Search | `/search` | Semantic search + RAG Q&A with source citations | ✅ Live |
-| 4 | GIS Maps | `/maps` | Interactive choropleth maps with real district boundaries | ✅ Live |
-| 5 | Workspaces | `/workspaces` | Collaborative research rooms with discussions | ✅ Live |
-| 6 | Policy Simulation | `/policy-sim` | State-calibrated reform outcome modeling | ✅ Live |
-| 7 | Innovation Portal | `/innovation` | Hackathons, grants, pilots, competitions | ✅ Live |
-| 8 | Audit Trail | `/audit` | Immutable logs + blockchain document provenance | ✅ Live |
-| 9 | API Integrations | `/integrations` | DILRMP, Bhuvan, NAKSHA connector endpoints | ✅ Live |
+| 1 | National Dashboard | `/dashboard` | KPIs, land use trends, dispute analytics | Live |
+| 2 | Knowledge Repository | `/repository` | Research, policy, legal docs, datasets, case studies | Live |
+| 3 | AI Search | `/search` | Semantic search + RAG Q&A with source citations | Live |
+| 4 | GIS Maps | `/maps` | Interactive choropleth maps with real district boundaries | Live |
+| 5 | Workspaces | `/workspaces` | Collaborative research rooms with discussions | Live |
+| 6 | Policy Simulation | `/policy-sim` | State-calibrated reform outcome modeling | Live |
+| 7 | Innovation Portal | `/innovation` | Hackathons, grants, pilots, competitions | Live |
+| 8 | Audit Trail | `/audit` | Immutable logs + blockchain document provenance | Live |
+| 9 | API Integrations | `/integrations` | DILRMP, Bhuvan, NAKSHA connector endpoints | Live |
 
 ---
 
